@@ -5905,7 +5905,7 @@ function tryMachaoS1(p){
   if(!p.mcFlying) p.mcFlying = [];
   p.mcFlying.push({
     kind:'throw', x0, y0, x1, y1, ux, uy, x:x0, y:y0, ang, t:0, dur:MC_S1_DUR, hit:new Set(),
-    dmg: 185 * HERO_BALANCE.damageMul, killedBoost:false
+    dmg: 240 * HERO_BALANCE.damageMul, killedBoost:false
   });
 }
 function tryMachaoS2(p){
@@ -5920,7 +5920,7 @@ function tryMachaoS2(p){
   faceTo(p, ang); p.turnBoost = 0;
   if(Input.ind){ Input.ind.castAng = ang; Input.ind.castHoldT = Math.max(Input.ind.castHoldT||0, 0.25); }
   mcSkillCastHaste(p);
-  const dmg = 195 * HERO_BALANCE.damageMul;
+  const dmg = 240 * HERO_BALANCE.damageMul;
   const R = 56;
   for(const foe of G.enemies){
     if(foe.dead || foe.hp<=0) continue;
